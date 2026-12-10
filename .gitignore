@@ -1,0 +1,11 @@
+# Build outputs
+QuickPNG.exe
+dist/
+*.pdb
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vs/
+*.user
